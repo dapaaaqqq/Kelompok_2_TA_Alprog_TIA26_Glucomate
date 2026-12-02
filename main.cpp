@@ -40,7 +40,7 @@ int main() {
                 cout << "Terima kasih sudah bermain GlucoMate. Sampai jumpa!\n";
                 break;
             default:
-                cout << "Pilihan tidak ada. Silakan coba lagi.\n";
+                cout << "Pilihan tidak ada. coba lagi.\n";
         }
     } while (pilihan != 4);
 
