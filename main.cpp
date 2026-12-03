@@ -16,6 +16,7 @@ int main() {
 
     do {
         menu();
+        cout << "Masukkan pilihan: ";
         cin >> pilihan;
 
         switch (pilihan) {
