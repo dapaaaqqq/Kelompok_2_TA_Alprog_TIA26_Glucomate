@@ -23,10 +23,6 @@ struct jajanan {
     jajancategory kategori;
 };
 
-union IDguladarah {
-    int kodenumerik;
-    char kodekarakter[4];
-};
 
 // Prototype
 void menu();
