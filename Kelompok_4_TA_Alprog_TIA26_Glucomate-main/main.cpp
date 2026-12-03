@@ -31,13 +31,13 @@ int main() {
                 break; 
             case 3:
                 if (profileAktif.name == "") {
-                    cout << "Silahkan mendaftar terlebih dahulu di menu1\n";
+                    cout << "Silahkan mendaftar terlebih dahulu di menu 1\n";
                 } else {
                     showlaporan (riwayatMakanan, jumlahDimakan, profileAktif);
                 }
                 break;
             case 4:
-                cout << "Terima kasih sudah bermain GlucoMate. Sampai jumpa!\n";
+                cout << "Terima kasih sudah menggunakan GlucoMate. Sampai jumpa!\n";
                 break;
             default:
                 cout << "Pilihan tidak ada. Silakan coba lagi.\n";

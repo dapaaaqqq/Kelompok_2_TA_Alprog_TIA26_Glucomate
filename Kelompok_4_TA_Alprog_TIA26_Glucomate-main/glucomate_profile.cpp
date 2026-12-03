@@ -1,4 +1,4 @@
-#include "glucomate.h"
+ #include "glucomate.h"
 
 void menu() {
     cout << "===========================================" << endl;
