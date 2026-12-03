@@ -38,7 +38,7 @@ int main() {
                 }
                 break;
             case 4:
-                cout << "Terima kasih sudah bermain GlucoMate. Sampai jumpa!\n";
+                cout << "Terima kasih sudah pakai GlucoMate. Sampai jumpa!\n";
                 break;
             default:
                 cout << "Pilihan tidak ada. coba lagi.\n";
