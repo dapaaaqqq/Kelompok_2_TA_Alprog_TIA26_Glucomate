@@ -23,7 +23,6 @@ struct jajanan {
     jajancategory kategori;
 };
 
-
 // Prototype
 void menu();
 void inputprofil(profile &p);
